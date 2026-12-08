@@ -14,6 +14,7 @@ Computer science student grade 4 at NASEY!! A girl with magical power who can ha
 
 🔭 &nbsp;I'm currently working on **Application web for sales**  
 🌱 &nbsp;I'm currently learning **Frameworks for back-end and front-end**  
+🌱 &nbsp;I'm currently learning **Networking Administration, all what is related with Networking**
 ⚡ &nbsp;Fun fact: **I learnt mySQL in less than 24hours**
 
 ### 🛠️ Tech Stack
